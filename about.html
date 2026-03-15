@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — pythondeveloper.in | The Python Developer Universe</title>
+  <meta name="description" content="Learn about pythondeveloper.in — a comprehensive Python learning platform built by developers, for developers. Our mission, what we're building, and who we are."/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://pythondeveloper.in/about.html"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://pythondeveloper.in/about.html"/>
+  <meta property="og:title" content="About — pythondeveloper.in"/>
+  <meta property="og:description" content="The complete Python developer resource — built for developers at every level, from beginner to production engineer."/>
+  <meta property="og:site_name" content="pythondeveloper.in"/>
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="About — pythondeveloper.in"/>
+  <meta name="twitter:description" content="The complete Python developer resource — built for developers at every level."/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": "https://pythondeveloper.in/about.html",
+    "url": "https://pythondeveloper.in/about.html",
+    "name": "About pythondeveloper.in",
+    "description": "pythondeveloper.in is a comprehensive Python learning platform covering tutorials, career roadmaps, references and developer tools.",
+    "inLanguage": "en-IN",
+    "isPartOf": { "@id": "https://pythondeveloper.in/#website" },
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://pythondeveloper.in/" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://pythondeveloper.in/about.html" }
+      ]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode:'class',
+      theme:{ extend:{ fontFamily:{ mono:['"JetBrains Mono"','"Fira Code"','monospace'], sans:['"DM Sans"','sans-serif'], display:['"Space Mono"','monospace'] },
+        colors:{ py:{ yellow:'#FFD43B', blue:'#4B8BBE', dark:'#0d0d0d', card:'#111111', border:'#1e1e1e', text:'#e2e2e2', dim:'#888888' } } } }
+    }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐍</text></svg>"/>
+  <style>
+    :root{--yellow:#FFD43B;--blue:#4B8BBE;--bg:#0d0d0d;--card:#111111;--border:#1e1e1e;}
+    *{box-sizing:border-box;}html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:#e2e2e2;font-family:'DM Sans',sans-serif;overflow-x:hidden;}
+    body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(75,139,190,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(75,139,190,0.03) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:0;}
+    .nav-link{position:relative;transition:color .2s;text-decoration:none;color:#888;}
+    .nav-link::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--yellow);transition:width .25s;}
+    .nav-link:hover::after{width:100%;}.nav-link:hover{color:var(--yellow);}
+    .prose h2{font-family:'Space Mono',monospace;color:#fff;font-size:1.2rem;font-weight:700;margin:2rem 0 .75rem;padding-bottom:.5rem;border-bottom:1px solid var(--border);}
+    .prose p{color:#9AA5B4;line-height:1.85;margin-bottom:1.1rem;font-size:15px;}
+    .prose ul{margin-bottom:1.2rem;}
+    .prose ul li{color:#9AA5B4;font-size:14.5px;padding:3px 0 3px 18px;position:relative;line-height:1.7;}
+    .prose ul li::before{content:'→';position:absolute;left:0;color:var(--yellow);font-size:11px;top:5px;}
+    .prose strong{color:#e2e2e2;}
+    .info-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:24px;}
+    #mobile-menu{display:none;}#mobile-menu.open{display:block;}
+  </style>
+</head>
+<body class="relative min-h-screen">
+
+<nav class="sticky top-0 z-50 border-b border-py-border bg-py-dark/90 backdrop-blur-md" aria-label="Main navigation">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-14">
+      <a href="/" class="font-display font-bold text-lg" style="color:#FFD43B;text-decoration:none;">
+        python<span style="color:#4B8BBE;">developer</span><span style="color:#888;">.in</span>
+      </a>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="/"            class="nav-link">Home</a>
+        <a href="about.html"   class="nav-link" style="color:var(--yellow);">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="privacy.html" class="nav-link">Privacy</a>
+      </div>
+      <button id="burger" class="md:hidden p-2 text-py-dim" aria-label="Open menu">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="md:hidden border-t border-py-border py-3 space-y-1 text-sm">
+      <a href="/" class="block px-2 py-2 nav-link">Home</a>
+      <a href="about.html" class="block px-2 py-2 nav-link">About</a>
+      <a href="contact.html" class="block px-2 py-2 nav-link">Contact</a>
+      <a href="privacy.html" class="block px-2 py-2 nav-link">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<main class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-16">
+
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="mb-8">
+    <ol class="flex items-center gap-2 text-xs font-mono text-py-dim" itemscope itemtype="https://schema.org/BreadcrumbList">
+      <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a href="/" itemprop="item" style="color:var(--dim);text-decoration:none;" class="hover:text-py-yellow transition-colors"><span itemprop="name">Home</span></a>
+        <meta itemprop="position" content="1"/>
+      </li>
+      <span>/</span>
+      <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <span itemprop="name" style="color:var(--yellow);">About</span>
+        <meta itemprop="position" content="2"/>
+      </li>
+    </ol>
+  </nav>
+
+  <header class="mb-12">
+    <h1 class="font-display text-3xl sm:text-4xl font-bold text-white mb-4 leading-tight">About pythondeveloper.in</h1>
+    <p class="text-py-dim text-lg leading-relaxed">The complete Python developer resource — built by Python developers, for Python developers.</p>
+  </header>
+
+  <div class="grid md:grid-cols-3 gap-8 mb-16">
+    <div class="info-card text-center">
+      <div class="text-3xl mb-2">🐍</div>
+      <div class="font-display font-bold text-white text-xl mb-1">150+</div>
+      <div class="text-py-dim text-xs font-mono">Tutorials planned</div>
+    </div>
+    <div class="info-card text-center">
+      <div class="text-3xl mb-2">🗺️</div>
+      <div class="font-display font-bold text-white text-xl mb-1">13</div>
+      <div class="text-py-dim text-xs font-mono">Career roadmaps</div>
+    </div>
+    <div class="info-card text-center">
+      <div class="text-3xl mb-2">🌏</div>
+      <div class="font-display font-bold text-white text-xl mb-1">India</div>
+      <div class="text-py-dim text-xs font-mono">Built &amp; based in</div>
+    </div>
+  </div>
+
+  <div class="prose">
+
+    <h2>Our Mission</h2>
+    <p>
+      Python is the world's most popular programming language — but finding a single, <strong>high-quality, organised</strong>
+      resource that takes you from your first <code style="font-family:'JetBrains Mono',monospace;background:#1a1a1a;color:#FFD43B;padding:1px 5px;border-radius:3px;">print("Hello, World!")</code>
+      to production-grade systems is harder than it should be.
+    </p>
+    <p>
+      <strong>pythondeveloper.in</strong> exists to fix that. We're building the Python resource we always wished existed —
+      structured, practical, and deep enough to actually advance your career.
+    </p>
+
+    <h2>What We're Building</h2>
+    <ul>
+      <li><strong>Step-by-step tutorials</strong> — 150+ tutorials covering Python core, web development, data engineering, ML/AI, DevOps, cloud, security, and more. Built for real learning, not quick scanning.</li>
+      <li><strong>Interactive career roadmaps</strong> — 13 Python career paths with trackable skill checklists, so you always know what to learn next.</li>
+      <li><strong>Quick reference guides</strong> — Every Python built-in, stdlib module, and common pattern — searchable and up-to-date with Python 3.12/3.13.</li>
+      <li><strong>Project walkthroughs</strong> — End-to-end project guides that produce real, portfolio-worthy code.</li>
+      <li><strong>Python jobs board</strong> — Curated Python developer job listings with honest salary data and interview prep resources.</li>
+    </ul>
+
+    <h2>Our Approach</h2>
+    <p>
+      We believe the best Python learning happens through <strong>practical, well-explained examples</strong> — not wall-to-wall theory.
+      Every tutorial on pythondeveloper.in is written with these principles:
+    </p>
+    <ul>
+      <li>Real code you can run immediately</li>
+      <li>Explanations that assume you're smart, not that you're a beginner</li>
+      <li>Context on <em>why</em> something works, not just <em>how</em></li>
+      <li>Common mistakes and how to avoid them</li>
+      <li>Links to official documentation for deeper dives</li>
+    </ul>
+
+    <h2>Who Is This For?</h2>
+    <p>
+      pythondeveloper.in is designed for <strong>working developers and students</strong> who are serious about Python —
+      whether you're just starting out, transitioning into a new specialisation (say, moving from backend to data engineering),
+      or looking to level up in your current role.
+    </p>
+    <p>
+      We cover every major Python career path: web development, data engineering, data science, ML engineering, AI/LLM engineering,
+      DevOps and cloud, cybersecurity, QA automation, embedded/IoT, quantitative finance, and bioinformatics.
+    </p>
+
+    <h2>Transparency</h2>
+    <p>
+      pythondeveloper.in is a free resource. We may display advertisements and eventually offer a premium tier — but our core
+      content will always be free. We are not affiliated with the Python Software Foundation.
+      All original content is written and owned by pythondeveloper.in.
+    </p>
+
+    <h2>Get In Touch</h2>
+    <p>
+      Have a suggestion, spotted an error, or want to contribute? We'd love to hear from you.
+      Head over to our <a href="contact.html" style="color:var(--blue);" class="hover:text-yellow-400 transition-colors">Contact page</a> and drop us a message.
+    </p>
+
+  </div>
+
+</main>
+
+<footer class="relative z-10 border-t border-py-border mt-8" aria-label="Footer">
+  <div class="max-w-7xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <a href="/" class="font-display font-bold text-white text-sm" style="text-decoration:none;">python<span style="color:#4B8BBE;">developer</span><span style="color:#888;">.in</span></a>
+    <nav class="flex gap-5 text-xs text-py-dim font-mono" aria-label="Footer navigation">
+      <a href="about.html"   class="hover:text-py-yellow transition-colors">About</a>
+      <a href="contact.html" class="hover:text-py-yellow transition-colors">Contact</a>
+      <a href="privacy.html" class="hover:text-py-yellow transition-colors">Privacy</a>
+      <a href="sitemap.xml"  class="hover:text-py-yellow transition-colors">Sitemap</a>
+    </nav>
+    <p class="text-py-dim text-xs font-mono">© 2025 pythondeveloper.in</p>
+  </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>$('#burger').on('click',()=>$('#mobile-menu').toggleClass('open'));</script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- ═══ PRIMARY SEO ═══ -->
+  <title>pythondeveloper.in — The Complete Python Developer Universe</title>
+  <meta name="description" content="pythondeveloper.in is the complete Python developer resource — tutorials, career roadmaps, reference guides, and tools for every Python skill level. Launching soon."/>
+  <meta name="keywords" content="Python tutorials, Python developer, learn Python, Python roadmap, Python career, Django, FastAPI, data engineering, machine learning Python, Python reference"/>
+  <meta name="author" content="pythondeveloper.in"/>
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+  <link rel="canonical" href="https://pythondeveloper.in/"/>
+
+  <!-- ═══ OPEN GRAPH ═══ -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://pythondeveloper.in/"/>
+  <meta property="og:title" content="pythondeveloper.in — The Complete Python Developer Universe"/>
+  <meta property="og:description" content="Everything Python in one place — tutorials, career roadmaps, references, tools and more. Launching soon."/>
+  <meta property="og:image" content="https://pythondeveloper.in/assets/og-image.png"/>
+  <meta property="og:site_name" content="pythondeveloper.in"/>
+  <meta property="og:locale" content="en_IN"/>
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@pythondevdotin"/>
+  <meta name="twitter:title" content="pythondeveloper.in — The Complete Python Developer Universe"/>
+  <meta name="twitter:description" content="Everything Python in one place — tutorials, career roadmaps, references and tools. Launching soon."/>
+  <meta name="twitter:image" content="https://pythondeveloper.in/assets/og-image.png"/>
+
+  <!-- ═══ JSON-LD STRUCTURED DATA ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://pythondeveloper.in/#website",
+        "url": "https://pythondeveloper.in/",
+        "name": "pythondeveloper.in",
+        "description": "The complete Python developer resource — tutorials, roadmaps, references, and tools for every Python skill level.",
+        "inLanguage": "en-IN",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://pythondeveloper.in/tutorials/?q={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://pythondeveloper.in/#organization",
+        "name": "pythondeveloper.in",
+        "url": "https://pythondeveloper.in/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pythondeveloper.in/assets/logo.png",
+          "width": 200,
+          "height": 200
+        },
+        "sameAs": [
+          "https://github.com/pythondeveloper-in",
+          "https://twitter.com/pythondevdotin"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "hello@pythondeveloper.in",
+          "contactType": "customer support",
+          "availableLanguage": "English"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://pythondeveloper.in/#webpage",
+        "url": "https://pythondeveloper.in/",
+        "name": "pythondeveloper.in — The Complete Python Developer Universe",
+        "description": "Everything Python in one place — tutorials, career roadmaps, references and tools. Launching soon.",
+        "isPartOf": { "@id": "https://pythondeveloper.in/#website" },
+        "about": { "@id": "https://pythondeveloper.in/#organization" },
+        "datePublished": "2025-01-01",
+        "dateModified": "2025-06-15",
+        "inLanguage": "en-IN",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://pythondeveloper.in/"
+            }
+          ]
+        }
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "pythondeveloper.in",
+        "url": "https://pythondeveloper.in/",
+        "description": "Online Python learning platform covering tutorials, career roadmaps, references and developer tools.",
+        "teaches": ["Python Programming", "Django", "FastAPI", "Data Engineering", "Machine Learning", "Apache Spark", "AWS", "DevOps"]
+      }
+    ]
+  }
+  </script>
+
+  <!-- ═══ PRECONNECTS & FONTS ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            mono:    ['"JetBrains Mono"', '"Fira Code"', 'monospace'],
+            sans:    ['"DM Sans"', 'sans-serif'],
+            display: ['"Space Mono"', 'monospace'],
+          },
+          colors: {
+            py: {
+              yellow: '#FFD43B', blue: '#4B8BBE',
+              dark: '#0d0d0d', card: '#111111',
+              border: '#1e1e1e', text: '#e2e2e2', dim: '#888888',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Favicon inline SVG fallback -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐍</text></svg>"/>
+
+  <style>
+    :root { --yellow:#FFD43B; --blue:#4B8BBE; --bg:#0d0d0d; --card:#111111; --border:#1e1e1e; }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:#e2e2e2;font-family:'DM Sans',sans-serif;overflow-x:hidden;}
+
+    body::before{
+      content:'';position:fixed;inset:0;
+      background-image:linear-gradient(rgba(75,139,190,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(75,139,190,0.03) 1px,transparent 1px);
+      background-size:40px 40px;pointer-events:none;z-index:0;
+    }
+    .orb{position:fixed;border-radius:50%;filter:blur(80px);opacity:.12;pointer-events:none;z-index:0;}
+
+    /* ── navbar ── */
+    .nav-link{position:relative;transition:color .2s;text-decoration:none;color:#888;}
+    .nav-link::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;background:var(--yellow);transition:width .25s;}
+    .nav-link:hover::after{width:100%;}
+    .nav-link:hover{color:var(--yellow);}
+
+    /* ── countdown ── */
+    .count-box{
+      background:var(--card);border:1px solid var(--border);
+      border-radius:10px;padding:16px 20px;text-align:center;min-width:80px;
+    }
+    .count-num{font-family:'Space Mono',monospace;font-size:2.2rem;font-weight:700;color:var(--yellow);line-height:1;}
+    .count-lbl{font-family:'JetBrains Mono',monospace;font-size:10px;color:#888;margin-top:4px;text-transform:uppercase;letter-spacing:.1em;}
+
+    /* ── feature card ── */
+    .feat-card{
+      background:var(--card);border:1px solid var(--border);border-radius:10px;
+      padding:22px;transition:border-color .2s,transform .2s,box-shadow .2s;
+    }
+    .feat-card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 8px 28px rgba(75,139,190,.12);}
+
+    /* ── code block ── */
+    .code-block{background:#080808;border:1px solid var(--border);border-radius:8px;position:relative;overflow:hidden;}
+    .code-block::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--yellow));}
+
+    /* ── tag ── */
+    .tag{display:inline-block;padding:2px 8px;border-radius:4px;font-size:11px;font-family:'JetBrains Mono',monospace;font-weight:500;border:1px solid;}
+
+    /* ── hero badge ── */
+    .hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(75,139,190,.1);border:1px solid rgba(75,139,190,.3);border-radius:100px;padding:4px 12px;font-size:12px;font-family:'JetBrains Mono',monospace;color:#4B8BBE;}
+
+    /* ── notify form ── */
+    #notify-email:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(75,139,190,.15);}
+
+    /* ── animations ── */
+    .anim{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease;}
+    .anim.visible{opacity:1;transform:translateY(0);}
+    @keyframes fadeUp{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
+    @keyframes blink{0%,100%{opacity:1;}50%{opacity:0;}}
+    @keyframes pulse-slow{0%,100%{opacity:1;}50%{opacity:.5;}}
+    .blink{animation:blink 1s step-end infinite;}
+    .pulse-slow{animation:pulse-slow 3s ease-in-out infinite;}
+
+    #mobile-menu{display:none;}
+    #mobile-menu.open{display:block;}
+
+    /* ── notify success ── */
+    #notify-success{display:none;}
+  </style>
+</head>
+
+<body class="relative min-h-screen">
+
+  <!-- orbs -->
+  <div class="orb" style="width:380px;height:380px;background:#4B8BBE;top:-120px;left:-100px;"></div>
+  <div class="orb" style="width:340px;height:340px;background:#FFD43B;bottom:200px;right:-80px;"></div>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="sticky top-0 z-50 border-b border-py-border bg-py-dark/90 backdrop-blur-md" id="navbar" aria-label="Main navigation">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-14">
+
+        <a href="/" aria-label="pythondeveloper.in home" class="flex items-center gap-2">
+          <span class="font-display font-bold text-lg tracking-tight" style="color:#FFD43B;">
+            python<span style="color:#4B8BBE;">developer</span><span style="color:#888;">.in</span>
+          </span>
+          <span class="tag" style="color:#FFD43B;border-color:rgba(255,212,59,.3);background:rgba(255,212,59,.07);">launching</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#features"  class="nav-link">Features</a>
+          <a href="#topics"    class="nav-link">Topics</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#notify" class="px-3 py-1.5 text-sm font-semibold rounded-md text-py-dark" style="background:var(--yellow);">
+            Notify Me
+          </a>
+        </div>
+
+        <button id="burger" class="md:hidden p-2 text-py-dim" aria-label="Open menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="md:hidden border-t border-py-border py-3 space-y-1 text-sm">
+        <a href="#features"    class="block px-2 py-2 nav-link">Features</a>
+        <a href="#topics"      class="block px-2 py-2 nav-link">Topics</a>
+        <a href="about.html"   class="block px-2 py-2 nav-link">About</a>
+        <a href="contact.html" class="block px-2 py-2 nav-link">Contact</a>
+        <a href="privacy.html" class="block px-2 py-2 nav-link">Privacy</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <main>
+  <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12" aria-label="Hero section">
+    <div class="max-w-3xl mx-auto text-center">
+
+      <div class="hero-badge mb-6 mx-auto w-fit">
+        <span class="w-1.5 h-1.5 rounded-full bg-green-400 pulse-slow inline-block"></span>
+        Coming Soon · pythondeveloper.in
+      </div>
+
+      <h1 class="font-display text-4xl sm:text-6xl font-bold leading-tight mb-6 text-white">
+        The Complete<br/>
+        <span style="color:var(--yellow);">Python Universe</span><br/>
+        <span style="color:#888;font-size:.55em;font-weight:400;">in one place.</span>
+      </h1>
+
+      <p class="text-py-dim text-lg leading-relaxed mb-10 max-w-2xl mx-auto">
+        Tutorials for every level, career roadmaps for every path, references for every concept —
+        <strong style="color:#e2e2e2;">pythondeveloper.in</strong> is being built right now.
+        Be the first to know when we launch.
+      </p>
+
+      <!-- ── Countdown ── -->
+      <div class="flex justify-center gap-4 mb-12" id="countdown" aria-label="Launch countdown">
+        <div class="count-box"><div class="count-num" id="cd-days">00</div><div class="count-lbl">Days</div></div>
+        <div class="count-box"><div class="count-num" id="cd-hours">00</div><div class="count-lbl">Hours</div></div>
+        <div class="count-box"><div class="count-num" id="cd-mins">00</div><div class="count-lbl">Mins</div></div>
+        <div class="count-box"><div class="count-num" id="cd-secs">00</div><div class="count-lbl">Secs</div></div>
+      </div>
+
+      <!-- ── Notify form ── -->
+      <div id="notify" class="max-w-md mx-auto">
+        <p class="text-py-dim text-sm mb-3 font-mono">Get notified the day we go live:</p>
+        <form id="notify-form" class="flex gap-2" novalidate aria-label="Email notification signup">
+          <input
+            type="email" id="notify-email" name="email"
+            placeholder="your@email.com" required autocomplete="email"
+            class="flex-1 bg-py-card border border-py-border rounded-md px-4 py-2.5 text-sm text-py-text placeholder-py-dim font-mono focus:outline-none transition-colors"
+            aria-label="Your email address"
+          />
+          <button type="submit" class="px-5 py-2.5 rounded-md font-semibold text-sm text-py-dark whitespace-nowrap" style="background:var(--yellow);">
+            Notify Me →
+          </button>
+        </form>
+        <div id="notify-success" class="mt-3 text-green-400 text-sm font-mono">
+          ✓ You're on the list! We'll email you on launch day.
+        </div>
+        <div id="notify-error" class="mt-3 text-red-400 text-sm font-mono hidden">
+          Please enter a valid email address.
+        </div>
+        <p class="text-py-dim text-xs mt-3 font-mono">No spam. Unsubscribe anytime. See our <a href="privacy.html" style="color:var(--blue);" class="hover:text-yellow-400 transition-colors">Privacy Policy</a>.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ CODE PREVIEW ══════════════ -->
+  <section class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-8 anim" aria-label="Code preview">
+    <div class="code-block">
+      <div class="flex items-center gap-2 px-4 py-3 border-b border-py-border bg-py-card/50">
+        <span class="w-3 h-3 rounded-full" style="background:#ff5f56;"></span>
+        <span class="w-3 h-3 rounded-full" style="background:#ffbd2e;"></span>
+        <span class="w-3 h-3 rounded-full" style="background:#27c93f;"></span>
+        <span class="ml-3 text-py-dim text-xs font-mono">python_universe.py</span>
+      </div>
+      <div class="p-6 font-mono text-sm leading-relaxed overflow-x-auto">
+<pre style="color:#e2e2e2;"><span style="color:#569cd6;">class</span> <span style="color:#dcdcaa;">PythonUniverse</span>:
+    <span style="color:#608b4e;">"""Everything Python. One domain. Launching soon."""</span>
+
+    <span style="color:#569cd6;">def</span> <span style="color:#dcdcaa;">__init__</span>(<span style="color:#9cdcfe;">self</span>):
+        <span style="color:#9cdcfe;">self</span>.tutorials  = <span style="color:#b5cea8;">150</span>   <span style="color:#608b4e;"># + growing weekly</span>
+        <span style="color:#9cdcfe;">self</span>.roadmaps   = <span style="color:#b5cea8;">13</span>    <span style="color:#608b4e;"># career paths</span>
+        <span style="color:#9cdcfe;">self</span>.references = <span style="color:#b5cea8;">500</span>   <span style="color:#608b4e;"># built-ins & stdlib</span>
+        <span style="color:#9cdcfe;">self</span>.domains    = [
+            <span style="color:#ce9178;">"Backend · Django · FastAPI"</span>,
+            <span style="color:#ce9178;">"Data Engineering · Spark · Airflow"</span>,
+            <span style="color:#ce9178;">"ML · AI / LLM Engineering"</span>,
+            <span style="color:#ce9178;">"DevOps · AWS · Docker · K8s"</span>,
+            <span style="color:#ce9178;">"QA · Security · Embedded · Quant"</span>,
+        ]
+
+    <span style="color:#569cd6;">def</span> <span style="color:#dcdcaa;">launch</span>(<span style="color:#9cdcfe;">self</span>):
+        <span style="color:#dcdcaa;">print</span>(<span style="color:#ce9178;">"🚀 pythondeveloper.in — going live soon!"</span>)
+        <span style="color:#c586c0;">return</span> <span style="color:#ce9178;">"subscribe to be first"</span><span class="blink" style="color:var(--yellow);">_</span>
+
+<span style="color:#dcdcaa;">PythonUniverse</span>().<span style="color:#dcdcaa;">launch</span>()</pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ WHAT'S COMING ══════════════ -->
+  <section id="features" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16" aria-label="Upcoming features">
+    <div class="text-center mb-12 anim">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">What's coming</h2>
+      <p class="text-py-dim text-sm max-w-lg mx-auto">Everything a Python developer needs, from first print() to production systems.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <article class="feat-card anim" style="transition-delay:.05s;">
+        <div class="text-2xl mb-3">📚</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">Step-by-Step Tutorials</h3>
+        <p class="text-py-dim text-xs leading-relaxed">150+ tutorials covering OOP, async, decorators, Spark, FastAPI, AWS, Docker and more — structured for real learning, not just reference skimming.</p>
+        <div class="mt-4 flex flex-wrap gap-1">
+          <span class="tag" style="color:#4ade80;border-color:rgba(74,222,128,.3);background:rgba(74,222,128,.07);">beginner</span>
+          <span class="tag" style="color:#FFD43B;border-color:rgba(255,212,59,.3);background:rgba(255,212,59,.07);">intermediate</span>
+          <span class="tag" style="color:#f87171;border-color:rgba(248,113,113,.3);background:rgba(248,113,113,.07);">advanced</span>
+        </div>
+      </article>
+
+      <article class="feat-card anim" style="transition-delay:.1s;">
+        <div class="text-2xl mb-3">🗺️</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">Career Roadmaps</h3>
+        <p class="text-py-dim text-xs leading-relaxed">Interactive roadmaps for 13 Python careers — Backend, Data Engineering, ML, AI/LLM, DevOps, Security, QA, Quant Finance and more. Track your progress.</p>
+        <div class="mt-4">
+          <span class="text-xs font-mono" style="color:var(--blue);">13 career paths →</span>
+        </div>
+      </article>
+
+      <article class="feat-card anim" style="transition-delay:.15s;">
+        <div class="text-2xl mb-3">⚡</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">Quick Reference</h3>
+        <p class="text-py-dim text-xs leading-relaxed">Every Python built-in, stdlib module, common patterns, and cheatsheets — searchable, bookmark-able, and always up to date with the latest Python version.</p>
+        <div class="mt-4">
+          <span class="text-xs font-mono" style="color:var(--yellow);">Python 3.12 / 3.13 →</span>
+        </div>
+      </article>
+
+      <article class="feat-card anim" style="transition-delay:.2s;">
+        <div class="text-2xl mb-3">🤖</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">AI / LLM & Data Engineering</h3>
+        <p class="text-py-dim text-xs leading-relaxed">Deep dives into LangChain, RAG, vector databases, Apache Spark, Delta Lake, Airflow DAGs, Databricks — the stuff that actually gets you hired in 2025.</p>
+      </article>
+
+      <article class="feat-card anim" style="transition-delay:.25s;">
+        <div class="text-2xl mb-3">🔧</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">Projects & Tools</h3>
+        <p class="text-py-dim text-xs leading-relaxed">Real-world project ideas with full walkthroughs, online Python tools, code playgrounds and templates you can actually use in production.</p>
+      </article>
+
+      <article class="feat-card anim" style="transition-delay:.3s;">
+        <div class="text-2xl mb-3">💼</div>
+        <h3 class="font-display font-bold text-white text-sm mb-2">Python Jobs Board</h3>
+        <p class="text-py-dim text-xs leading-relaxed">Curated Python developer job listings, salary data, interview prep resources, and a weekly digest of Python ecosystem news.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════ TOPICS PREVIEW ══════════════ -->
+  <section id="topics" class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12" aria-label="Topic areas">
+    <div class="text-center mb-10 anim">
+      <h2 class="font-display text-2xl font-bold text-white mb-2">Every Python Domain</h2>
+      <p class="text-py-dim text-sm">From web backends to bioinformatics — we cover it all.</p>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3 anim">
+      <span class="tag" style="color:#4B8BBE;border-color:rgba(75,139,190,.3);background:rgba(75,139,190,.07);padding:6px 14px;font-size:13px;">🌐 Django & FastAPI</span>
+      <span class="tag" style="color:#22c55e;border-color:rgba(34,197,94,.3);background:rgba(34,197,94,.07);padding:6px 14px;font-size:13px;">⚙️ Data Engineering</span>
+      <span class="tag" style="color:#a78bfa;border-color:rgba(167,139,250,.3);background:rgba(167,139,250,.07);padding:6px 14px;font-size:13px;">🔬 Data Science</span>
+      <span class="tag" style="color:#f59e0b;border-color:rgba(245,158,11,.3);background:rgba(245,158,11,.07);padding:6px 14px;font-size:13px;">🤖 ML Engineering</span>
+      <span class="tag" style="color:#ec4899;border-color:rgba(236,72,153,.3);background:rgba(236,72,153,.07);padding:6px 14px;font-size:13px;">🦾 AI / LLM</span>
+      <span class="tag" style="color:#06b6d4;border-color:rgba(6,182,212,.3);background:rgba(6,182,212,.07);padding:6px 14px;font-size:13px;">☁️ DevOps & AWS</span>
+      <span class="tag" style="color:#ef4444;border-color:rgba(239,68,68,.3);background:rgba(239,68,68,.07);padding:6px 14px;font-size:13px;">🔒 Cybersecurity</span>
+      <span class="tag" style="color:#10b981;border-color:rgba(16,185,129,.3);background:rgba(16,185,129,.07);padding:6px 14px;font-size:13px;">✅ QA & Automation</span>
+      <span class="tag" style="color:#84cc16;border-color:rgba(132,204,22,.3);background:rgba(132,204,22,.07);padding:6px 14px;font-size:13px;">🔌 Embedded / IoT</span>
+      <span class="tag" style="color:#FFD43B;border-color:rgba(255,212,59,.3);background:rgba(255,212,59,.07);padding:6px 14px;font-size:13px;">⚡ Apache Spark</span>
+      <span class="tag" style="color:#f97316;border-color:rgba(249,115,22,.3);background:rgba(249,115,22,.07);padding:6px 14px;font-size:13px;">📈 Quant Finance</span>
+      <span class="tag" style="color:#8b5cf6;border-color:rgba(139,92,246,.3);background:rgba(139,92,246,.07);padding:6px 14px;font-size:13px;">🧬 Bioinformatics</span>
+      <span class="tag" style="color:#e2e2e2;border-color:rgba(226,226,226,.2);background:rgba(226,226,226,.05);padding:6px 14px;font-size:13px;">🐍 Python Core</span>
+    </div>
+  </section>
+
+  <!-- ══════════════ SECOND NOTIFY / CTA ══════════════ -->
+  <section class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16" aria-label="Stay updated">
+    <div class="border border-py-border rounded-xl p-8 sm:p-12 bg-py-card text-center anim">
+      <div class="hero-badge mb-5 mx-auto w-fit">📬 Early Access</div>
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">Be first in the Python Universe</h2>
+      <p class="text-py-dim text-sm leading-relaxed mb-8 max-w-lg mx-auto">
+        We're building fast. Subscribe to get notified on launch day — and get early access before we go public.
+      </p>
+      <form class="flex gap-3 max-w-md mx-auto flex-wrap justify-center" id="notify-form-2" novalidate aria-label="Second notification form">
+        <input type="email" name="email" placeholder="your@email.com" required
+          class="flex-1 min-w-48 bg-py-dark border border-py-border rounded-md px-4 py-2.5 text-sm text-py-text placeholder-py-dim font-mono focus:outline-none focus:border-py-blue transition-colors"
+          aria-label="Email address"/>
+        <button type="submit" class="px-6 py-2.5 rounded-md font-semibold text-sm text-py-dark" style="background:var(--yellow);">
+          Get Early Access
+        </button>
+      </form>
+      <p class="text-py-dim text-xs mt-4 font-mono">
+        No spam. Unsubscribe anytime. Read our <a href="privacy.html" style="color:var(--blue);" class="hover:underline">Privacy Policy</a>.
+      </p>
+    </div>
+  </section>
+  </main>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="relative z-10 border-t border-py-border mt-8" aria-label="Footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="font-display font-bold text-white mb-3">
+            python<span style="color:var(--blue);">developer</span><span style="color:#888;">.in</span>
+          </div>
+          <p class="text-py-dim text-xs leading-relaxed">
+            The complete Python developer resource — tutorials, roadmaps, references, and tools.
+          </p>
+        </div>
+        <div>
+          <div class="text-xs font-mono text-py-dim uppercase tracking-wider mb-3">Coming Soon</div>
+          <nav aria-label="Upcoming pages">
+            <div class="space-y-2 text-sm text-py-dim">
+              <span class="block opacity-50">Tutorials</span>
+              <span class="block opacity-50">Roadmap</span>
+              <span class="block opacity-50">Reference</span>
+              <span class="block opacity-50">Projects</span>
+            </div>
+          </nav>
+        </div>
+        <div>
+          <div class="text-xs font-mono text-py-dim uppercase tracking-wider mb-3">Coming Soon</div>
+          <nav aria-label="More upcoming pages">
+            <div class="space-y-2 text-sm text-py-dim">
+              <span class="block opacity-50">Blog</span>
+              <span class="block opacity-50">Jobs Board</span>
+              <span class="block opacity-50">Newsletter</span>
+              <span class="block opacity-50">Tools</span>
+            </div>
+          </nav>
+        </div>
+        <div>
+          <div class="text-xs font-mono text-py-dim uppercase tracking-wider mb-3">Site</div>
+          <nav aria-label="Site pages">
+            <div class="space-y-2 text-sm text-py-dim">
+              <a href="about.html"   class="block hover:text-py-yellow transition-colors">About</a>
+              <a href="contact.html" class="block hover:text-py-yellow transition-colors">Contact</a>
+              <a href="privacy.html" class="block hover:text-py-yellow transition-colors">Privacy Policy</a>
+              <a href="sitemap.xml"  class="block hover:text-py-yellow transition-colors">Sitemap</a>
+            </div>
+          </nav>
+        </div>
+      </div>
+
+      <div class="border-t border-py-border pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <p class="text-py-dim text-xs font-mono">© 2025 pythondeveloper.in — Built with 🐍 &amp; ❤️ in India</p>
+        <p class="text-py-dim text-xs font-mono">Not affiliated with the Python Software Foundation</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  // Mobile menu
+  $('#burger').on('click', ()=>$('#mobile-menu').toggleClass('open'));
+
+  // ── Countdown to launch ──
+  const LAUNCH = new Date('2025-09-01T00:00:00+05:30');
+  function tick() {
+    const diff = LAUNCH - Date.now();
+    if (diff <= 0) { $('#countdown').hide(); return; }
+    const d = Math.floor(diff/864e5);
+    const h = Math.floor((diff%864e5)/36e5);
+    const m = Math.floor((diff%36e5)/6e4);
+    const s = Math.floor((diff%6e4)/1e3);
+    const pad = n => String(n).padStart(2,'0');
+    $('#cd-days').text(pad(d));
+    $('#cd-hours').text(pad(h));
+    $('#cd-mins').text(pad(m));
+    $('#cd-secs').text(pad(s));
+  }
+  tick(); setInterval(tick, 1000);
+
+  // ── Notify forms ──
+  function handleNotify(e) {
+    e.preventDefault();
+    const email = $(this).find('[type=email]').val().trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      $('#notify-error').removeClass('hidden');
+      return;
+    }
+    $('#notify-error').addClass('hidden');
+    // Replace with real endpoint (Formspree, Netlify Forms, etc.)
+    // fetch('/api/subscribe', { method:'POST', body: JSON.stringify({email}), headers:{'Content-Type':'application/json'} });
+    $('#notify-success').show();
+    $(this).hide();
+  }
+  $('#notify-form').on('submit', handleNotify);
+  $('#notify-form-2').on('submit', function(e) {
+    e.preventDefault();
+    const email = $(this).find('[type=email]').val().trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return;
+    $(this).html('<div class="text-green-400 text-sm font-mono py-2">✓ You\'re on the list! We\'ll email you on launch day.</div>');
+  });
+
+  // ── Scroll animations ──
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.anim').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
